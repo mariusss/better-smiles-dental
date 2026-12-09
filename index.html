@@ -457,7 +457,7 @@ header.over:not(.solid) .logo circle{fill:#fff}header.over:not(.solid) .logo pat
 <h1 class="sp" style="font-size:clamp(44px,6vw,96px)">Your first visit, step by step</h1>
 <p class="lede rv" style="--d:.3s">No surprises. Here is everything that happens, from your first message to sitting down with Dr. Buda-Gordon.</p>
 <div class="fvf rv" style="--d:.4s"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#FFD25F"/><path d="M11 18c2 6 5 9 9 9s7-3 9-9" fill="none" stroke="#0B2F5B" stroke-width="3.400" stroke-linecap="round"/></svg>Arrive 15 minutes early</span><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#FFD25F"/><path d="M11 18c2 6 5 9 9 9s7-3 9-9" fill="none" stroke="#0B2F5B" stroke-width="3.400" stroke-linecap="round"/></svg>Bring your insurance details</span><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#FFD25F"/><path d="M11 18c2 6 5 9 9 9s7-3 9-9" fill="none" stroke="#0B2F5B" stroke-width="3.400" stroke-linecap="round"/></svg>Questions welcome</span></div>
-<div class="cta rv" style="--d:.5s"><a class="btn mag" href="#contact"><span>Request a visit</span></a><a class="btn ghost mag" href="forms/new-patient-forms-fillable.pdf" target="_blank" rel="noopener"><span>New patient forms (PDF)</span></a></div>
+<div class="cta rv" style="--d:.5s"><a class="btn mag" href="#contact"><span>Request a visit</span></a><a class="btn ghost mag" href="#forms"><span>Fill in your forms online</span></a></div>
 </div>
 <div class="fvh-p io"><img src="img/fv/welcome.webp" alt="A receptionist greeting a patient at the front desk" width="1600" height="1200"></div>
 </div></section>
@@ -469,7 +469,7 @@ header.over:not(.solid) .logo circle{fill:#fff}header.over:not(.solid) .logo pat
 </div></div>
 <ol class="fvs-l">
 <li class="on" data-s="0"><div class="ph-m"><img src="img/fv/book.webp" alt="A woman texting to book an appointment" width="1200" height="1600"></div><span class="k">1</span><h2>Tell us what you need</h2><p>Request a visit online, call (702) 685-5757, or text (702) 874-8077. We reply during office hours with a time that works for you.</p><div class="cta"><a class="btn dark mag" href="#contact"><span>Request a visit</span></a><a class="btn ghost mag" href="sms:+17028748077"><span>Text us</span></a></div></li>
-<li data-s="1"><div class="ph-m"><img src="img/fv/forms.webp" alt="A man filling in patient forms at his kitchen table" width="1200" height="1600"></div><span class="k">2</span><h2>Fill in your forms at home</h2><p>Fill in the new patient forms on your computer, or print them and fill them in by hand. Sign them and bring them with you so your appointment starts on time. Or arrive 15 minutes early and complete them here.</p><div class="cta"><a class="btn dark mag" href="forms/new-patient-forms-fillable.pdf" target="_blank" rel="noopener"><span>Fill in on your computer</span></a><a class="btn ghost mag" href="forms/new-patient-forms-printable.pdf" target="_blank" rel="noopener"><span>Printable version</span></a></div></li>
+<li data-s="1"><div class="ph-m"><img src="img/fv/forms.webp" alt="A man filling in patient forms at his kitchen table" width="1200" height="1600"></div><span class="k">2</span><h2>Fill in your forms at home</h2><p>Fill in the new patient forms right here on your phone or computer, then print, sign and bring them, so your appointment starts on time. Prefer paper? Print the blank forms, or arrive 15 minutes early and complete them here.</p><div class="cta"><a class="btn dark mag" href="#forms"><span>Fill in online</span></a><a class="btn ghost mag" href="forms/new-patient-forms-printable.pdf" target="_blank" rel="noopener"><span>Blank forms (PDF)</span></a></div></li>
 <li data-s="2"><div class="ph-m"><img src="img/p/exams.webp" alt="A dentist examining a patient’s teeth" width="1200" height="1600"></div><span class="k">3</span><h2>X-rays, a cleaning, and the doctor</h2><p>A hygienist goes over your medical history, takes x-rays and cleans your teeth. Dr. Buda-Gordon then examines your teeth, shows you anything of concern on the x-rays, and explains any treatment you need, with a timeline.</p></li>
 </ol>
 </div></section>
@@ -493,6 +493,124 @@ header.over:not(.solid) .logo circle{fill:#fff}header.over:not(.solid) .logo pat
 <div><h2 class="sp">Ready when you are</h2><p class="rv">Request a visit online, or call us at (702) 685-5757.</p></div>
 <div class="cta rv" style="flex:none"><a class="btn dark mag" href="#contact"><span>Request a visit</span></a><a class="btn ghost mag" href="tel:+17026855757"><span>Call (702) 685-5757</span></a></div>
 </div></div></section>
+</div>
+
+<style>
+.pf-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px;padding-bottom:clamp(28px,4vw,48px)}
+.pf-top>div{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.pf-act{display:flex;flex-wrap:wrap;gap:10px;flex:none}.pf-act .btn,.pf-end .btn{width:auto}@media (max-width:760px){.pf-act{flex:1 1 100%}.pf-act .btn{flex:1 1 auto}}
+.pf-note{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--soft)}
+.pf-tabs{position:sticky;top:76px;z-index:5;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px;margin:0 0 28px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-radius:999px;box-shadow:inset 0 0 0 1px var(--line)}
+.pf-tabs::-webkit-scrollbar{display:none}
+.pf-tabs a{flex:none;text-decoration:none;color:var(--soft);font-weight:600;font-size:15px;padding:10px 16px;border-radius:999px;transition:background .3s,color .3s}
+.pf-tabs a.on{background:var(--ink);color:#fff}
+.pf-part{scroll-margin-top:150px;margin-bottom:clamp(40px,5vw,64px)}
+.pf-part>h2{font-size:clamp(30px,3.400vw,46px);margin-bottom:8px}
+.pf-part>.sub{color:var(--soft);margin-bottom:22px;max-width:46em}
+.pf-card{background:#fff;border-radius:32px;padding:clamp(22px,3vw,40px);margin-bottom:18px;box-shadow:0 1px 0 var(--line)}
+.pf-card>h3{font:600 23px/1.15 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin-bottom:20px}
+.pf-card>h4{font-weight:600;font-size:16px;margin:26px 0 12px}
+.pf-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px 18px}
+.pf-f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.pf-f>span{font-weight:600;font-size:14px;color:var(--ink)}
+.pf-f input,.pf-f textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:50px;width:100%;outline:none;transition:background .25s,border-color .25s}
+.pf-f textarea{min-height:96px;resize:vertical}
+.pf-f input:focus,.pf-f textarea:focus{background:#fff;border-color:var(--ink)}
+.pf-ch{display:flex;flex-wrap:wrap;gap:8px}
+.pf-ch label{position:relative;cursor:pointer}
+.pf-ch input{position:absolute;opacity:0;pointer-events:none}
+.pf-ch label span{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:15px;color:var(--soft);transition:background .25s,color .25s,box-shadow .25s}
+.pf-ch label:hover span{box-shadow:inset 0 0 0 1px var(--soft)}
+.pf-ch input:checked+span{background:var(--ink);color:#fff;box-shadow:none}
+.pf-yn{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 28px}
+.pf-q{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);min-width:0}
+.pf-q>b{font-weight:500;font-size:15.500px;color:var(--ink);min-width:0}
+.pf-q .pf-ch label span{min-height:34px;padding:0 13px;font-size:14px}
+.pf-q input.mini{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 10px;width:110px;outline:none}
+.pf-long{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pf-long>b{font-weight:500;font-size:15.500px;max-width:46em}
+.pf-legal{color:var(--soft);font-size:15.500px;display:flex;flex-direction:column;gap:12px;max-width:62em}
+.pf-legal strong{color:var(--ink)}
+.pf-sign{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:22px}
+.pf-sign .ln{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:70px;border-bottom:1.500px solid var(--ink);padding-bottom:6px}
+.pf-sign .ln small{color:var(--soft);font-size:13px;order:2;padding-top:4px}
+.pf-sign .ln em{font-style:normal;font-size:13px;color:var(--soft)}
+.pf-pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:6px 0}
+.pf-pay div{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:16px;padding:14px 16px;font-weight:600}
+.pf-pay i{width:10px;height:10px;border-radius:50%;background:var(--sun);flex:none}
+.pf-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--sky);border-radius:32px;padding:clamp(24px,3vw,40px)}
+.pf-end h3{font:600 clamp(26px,2.600vw,36px)/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
+.pf-ph{display:none}
+@media (max-width:760px){.pf-g{grid-template-columns:repeat(6,minmax(0,1fr))}.pf-g>.pf-f{grid-column:span 6!important}.pf-g>.pf-f.h{grid-column:span 3!important}.pf-yn{grid-template-columns:1fr}.pf-long{flex-direction:column;gap:10px}.pf-sign{grid-template-columns:1fr}.pf-tabs{top:68px}}
+@media print{
+ @page{size:letter;margin:.45in .5in}
+ html,body{background:#fff!important}
+ body *{visibility:visible}
+ header,footer,#menu,#pre,#curtain,#bar,.pf-tabs,.pf-act,.pf-note,.pf-end,.page:not(#p-forms),#p-forms .pf-top p{display:none!important}
+ #p-forms{display:block!important;opacity:1!important;transform:none!important}
+ #p-forms .top{padding:0!important}
+ #p-forms .wrap{padding:0!important;max-width:none}
+ #p-forms h1{font-size:24pt!important;margin:0}
+ #p-forms .w i,#p-forms .sp .w i{transform:none!important;opacity:1!important}
+ .pf-ph{display:flex;justify-content:space-between;align-items:center;font:600 11pt 'Bricolage Grotesque',sans-serif;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:6pt;margin-bottom:10pt}
+ .pf-ph small{font:400 8pt 'Instrument Sans',sans-serif;color:var(--soft)}
+ .pf-top{padding-bottom:8pt!important}
+ .pf-part{break-before:page;margin:0}
+ .pf-part:first-of-type{break-before:auto}
+ .pf-part>h2{font-size:17pt;margin:0 0 2pt}
+ .pf-part>.sub{font-size:8.500pt;margin-bottom:6pt}
+ .pf-card{border-radius:10pt;padding:9pt 11pt;margin-bottom:7pt;box-shadow:none;border:.75pt solid var(--line);break-inside:avoid}
+ .pf-card>h3{font-size:11pt;margin-bottom:6pt}
+ .pf-card>h4{font-size:9pt;margin:7pt 0 4pt}
+ .pf-g{gap:5pt 9pt}
+ .pf-f{gap:1pt}
+ .pf-f>span{font-size:7pt;font-weight:500;color:var(--soft)}
+ .pf-f input,.pf-f textarea{background:none!important;border:0;border-bottom:.75pt solid #9FB3CA;border-radius:0;padding:1pt 0;min-height:0;height:15pt;font-size:9.500pt}
+ .pf-f textarea{height:auto;min-height:28pt;resize:none;overflow:hidden}
+ .pf-ch{gap:4pt}
+ .pf-ch label span{min-height:0;padding:0;background:none!important;box-shadow:none!important;color:var(--ink)!important;font-size:8pt;font-weight:500;gap:3pt}
+ .pf-ch label span::before{content:'';width:7pt;height:7pt;border:.75pt solid var(--soft);border-radius:1.500pt;display:inline-block;margin-right:3pt}
+ .pf-ch input:checked+span::before{background:var(--ink);border-color:var(--ink);box-shadow:inset 0 0 0 1.200pt #fff}
+ .pf-ch input:checked+span{font-weight:700}
+ .pf-yn{grid-template-columns:repeat(3,1fr);gap:0 12pt}
+ .pf-q{padding:1.600pt 0;gap:4pt;border-bottom:.5pt solid #E3EBF3}
+ .pf-q>b{font-size:7.800pt;font-weight:400}
+ .pf-q .pf-ch label span{font-size:7pt;padding:0}
+ .pf-q input.mini{width:46pt;font-size:8pt;padding:0;border:0;border-bottom:.75pt solid #9FB3CA;border-radius:0;background:none}
+ .pf-long{padding:3pt 0;gap:10pt}
+ .pf-long>b{font-size:8pt;font-weight:400}
+ .pf-legal{font-size:8.400pt;gap:5pt;max-width:none}
+ .pf-sign{margin-top:12pt;gap:14pt}
+ .pf-sign .ln{min-height:30pt;border-bottom-width:.75pt}
+ .pf-sign .ln small,.pf-sign .ln em{font-size:7pt}
+ .pf-pay{gap:5pt;grid-template-columns:1fr 1fr}
+ .pf-pay div{padding:5pt 8pt;font-size:8.500pt;border-radius:8pt}
+ .pf-pay i{width:6pt;height:6pt}
+ .pf-hide-print{display:none!important}
+ #pf ::placeholder{color:transparent}
+ .pf-q .pf-ch{flex-wrap:nowrap;flex:none}
+ .pf-q{padding:1.200pt 0;line-height:1.15}
+ .pf-ch label span{line-height:1.1}
+ .pf-card .sub{font-size:8pt!important;margin:0 0 5pt!important}
+ .pf-long .pf-ch{flex-wrap:nowrap;flex:none}
+ .pf-ch label span,.pf-q .pf-ch label span{min-height:0!important;padding:0!important}
+}
+</style>
+<!-- ============ FORMS ============ -->
+<div class="page" id="p-forms">
+<section class="top" style="padding-bottom:clamp(64px,8vw,120px)"><div class="wrap">
+<div class="pf-ph">Better Smiles Dental <small>375 N. Stephanie St, Suite 1511, Henderson, NV 89014 &nbsp; (702) 685-5757</small></div>
+<div class="pf-top"><div>
+<h1 class="sp" style="font-size:clamp(42px,5.400vw,84px)">New patient forms</h1>
+<p class="lede rv" style="--d:.25s">Fill them in here, then print them, sign where marked and bring them to your first visit. It takes about ten minutes.</p>
+<p class="pf-note rv" style="--d:.35s"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Nothing you type is sent or saved. It stays on this page until you print.</p>
+</div>
+<div class="pf-act rv" style="--d:.4s"><button class="btn dark mag" type="button" data-print><span>Print my forms</span></button><a class="btn ghost mag" href="forms/new-patient-forms-printable.pdf" target="_blank" rel="noopener"><span>Blank PDF to print</span></a></div>
+</div>
+<nav class="pf-tabs" aria-label="Form sections" id="pf-tabs"></nav>
+<form id="pf" autocomplete="on" onsubmit="return false"></form>
+<div class="pf-end"><div><h3>All done?</h3><p>Print, sign where marked, and bring the pages with you.</p></div><button class="btn dark mag" type="button" data-print><span>Print my forms</span></button></div>
+</div></section>
 </div>
 
 <!-- ============ CONTACT ============ -->
@@ -739,7 +857,7 @@ var stage=$('#d-stage'),simg=$('#d-img');
 if(!reduce&&matchMedia('(pointer:fine)').matches){stage.addEventListener('mousemove',function(e){var r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;simg.style.transform='rotateY('+(x*26).toFixed(1)+'deg) rotateX('+(-y*22).toFixed(1)+'deg) translate('+(x*26).toFixed(1)+'px,'+(y*22).toFixed(1)+'px)'});stage.addEventListener('mouseleave',function(){simg.style.transform=''})}
 
 /* ---------- router with curtain transition ---------- */
-var PAGES={home:'Better Smiles Dental — Henderson, NV',services:'Services — Better Smiles Dental',about:'Dr. Buda-Gordon — Better Smiles Dental','first-visit':'Your first visit — Better Smiles Dental',contact:'Hours and location — Better Smiles Dental'};
+var PAGES={home:'Better Smiles Dental — Henderson, NV',services:'Services — Better Smiles Dental',about:'Dr. Buda-Gordon — Better Smiles Dental','first-visit':'Your first visit — Better Smiles Dental',contact:'Hours and location — Better Smiles Dental',forms:'New patient forms — Better Smiles Dental'};
 var cur=null,curtain=$('#curtain'),busy=false;
 function parse(){var h=location.hash.replace('#','');if(h.indexOf('service-')===0&&byId[h.slice(8)])return {p:'service',s:byId[h.slice(8)],key:h};if(PAGES[h])return {p:h,key:h};return {p:'home',key:'home'}}
 function show(r){$$('.page').forEach(function(p){p.classList.toggle('on',p.id==='p-'+r.p)});
@@ -777,6 +895,86 @@ cmp.classList.toggle('on',fin);isf.classList.toggle('on',fin);
 var st=p<.14?0:p<.48?1:p<.86?2:3;if(st!==lastStep){iss.forEach(function(l,i){l.classList.toggle('on',i===st)});lastStep=st}}
 function cmpSet(){var v=+cmr.value;$('#cmh').style.left=v+'%';if(fin)phA.style.clipPath='inset(0 '+(100-v)+'% 0 0)'}
 cmr.addEventListener('input',cmpSet);
+
+/* ---------- online patient forms ---------- */
+(function(){
+var F=$('#pf');if(!F)return;var n=0;
+function id(){return 'pf'+(++n)}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function fld(l,sp,o){o=o||{};var i=id();if(o.type==='date'){o.type='text';o.ph='MM/DD/YYYY';o.im='numeric'}var inp=o.area?'<textarea id="'+i+'" name="'+esc(l)+'"></textarea>':'<input id="'+i+'" name="'+esc(l)+'" type="'+(o.type||'text')+'"'+(o.ac?' autocomplete="'+o.ac+'"':'')+(o.im?' inputmode="'+o.im+'"':'')+(o.ph?' placeholder="'+o.ph+'"':'')+'>';
+ return '<label class="pf-f'+(o.half?' h':'')+'" style="grid-column:span '+sp+'" for="'+i+'"><span>'+l+'</span>'+inp+'</label>'}
+function ch(name,opts,multi){var g=esc(name)+'_'+(++n);return '<div class="pf-ch" role="'+(multi?'group':'radiogroup')+'" aria-label="'+esc(name)+'">'+opts.map(function(o){return '<label><input type="'+(multi?'checkbox':'radio')+'" name="'+(multi?esc(name)+': '+esc(o):g)+'" value="'+esc(o)+'"><span>'+o+'</span></label>'}).join('')+'</div>'}
+function yn(q,extra){return '<div class="pf-q"><b>'+q+'</b>'+(extra||'')+ch(q,['Yes','No'])+'</div>'}
+function grp(lbl,sp,inner){return '<div class="pf-f" style="grid-column:span '+sp+'"><span>'+lbl+'</span>'+inner+'</div>'}
+function card(t,body){return '<div class="pf-card">'+(t?'<h3>'+t+'</h3>':'')+body+'</div>'}
+function g(x){return '<div class="pf-g">'+x+'</div>'}
+function sign(lbl,note){return '<div class="pf-sign"><div class="ln"><em class="pf-hide-print">Sign here after printing</em><small>'+lbl+'</small></div>'+'<label class="pf-f"><span>Date</span><input type="text" name="'+esc(lbl)+' date"></label></div>'}
+function part(key,title,sub,body){return '<section class="pf-part" id="pf-'+key+'" data-t="'+esc(title)+'"><h2>'+title+'</h2><p class="sub">'+sub+'</p>'+body+'</section>'}
+var DENT=['Bad breath','Bleeding gums','Blisters on lips or mouth','Burning sensation on tongue','Chew on one side of mouth','Cigarette, pipe or cigar smoking','Clicking or popping jaw','Dry mouth','Fingernail biting','Food collection between the teeth','Foreign objects','Grinding teeth','Gums swollen or tender','Jaw pain or tiredness','Lip or cheek biting','Loose teeth or broken fillings','Mouth breathing','Mouth pain, brushing','Orthodontic treatment','Pain around ear','Periodontal treatment','Sensitivity to cold','Sensitivity to heat','Sensitivity to sweets','Sensitivity when biting','Sores or growths in your mouth'];
+var MED=['AIDS/HIV','Anemia','Arthritis, rheumatism','Artificial heart valves','Artificial joints','Asthma','Back problems','Bleeding abnormally, with extractions or surgery','Blood disease','Cancer','Chemical dependency','Chemotherapy','Circulatory problems','Congenital heart lesions','Cortisone treatments','Cough, persistent or bloody','Diabetes','Emphysema','Epilepsy','Fainting or dizziness','Glaucoma','Headaches','Heart murmur','Heart problems','Hepatitis','Herpes','High blood pressure','Jaundice','Jaw pain','Kidney disease','Liver disease','Low blood pressure','Mitral valve prolapse','Nervous problems','Pacemaker','Psychiatric care','Radiation treatment','Respiratory disease','Rheumatic fever','Scarlet fever','Shortness of breath','Sinus trouble','Skin rash','Special diet','Stroke','Swollen feet or ankles','Swollen neck glands','Thyroid problems','Tonsillitis','Tuberculosis','Tumor or growth on head or neck','Ulcer','Venereal disease','Weight loss, unexplained','Do you wear contact lenses?'];
+var html='';
+html+=part('reg','Dental registration','About you, your insurance and how to reach you.',
+ card('Patient information',g(
+  fld('Date',4,{type:'date'})+fld('SS / HIC / Patient ID #',8)+
+  fld('Last name',5,{ac:'family-name'})+fld('First name',5,{ac:'given-name'})+fld('M.I.',2)+
+  fld('Address',12,{ac:'street-address'})+fld('City',6,{ac:'address-level2'})+fld('State',3,{ac:'address-level1',half:1})+fld('Zip',3,{ac:'postal-code',im:'numeric',half:1})+
+  fld('Email',12,{type:'email',ac:'email'})+
+  grp('Sex',4,ch('Sex',['M','F']))+fld('Age',3,{im:'numeric',half:1})+fld('Birthdate',5,{type:'date',ac:'bday',half:1})+
+  grp('Marital status',9,ch('Marital status',['Married','Widowed','Single','Minor','Separated','Divorced','Partnered']))+fld('Partnered for (years)',3)+
+  fld('Patient employer / school',6)+fld('Occupation',6)+
+  fld('Employer / school address',8)+fld('Employer / school phone',4,{type:'tel'})+
+  fld("Spouse's name",6)+fld("Spouse's birthdate",3,{type:'date',half:1})+fld("Spouse's SS#",3,{half:1})+
+  fld("Spouse's employer",6)+fld('Whom may we thank for referring you?',6)))+
+ card('Dental insurance',g(
+  fld('Who is responsible for this account?',7)+fld('Relationship to patient',5)+
+  fld('Insurance co.',7)+fld('Group #',5)+
+  '<div style="grid-column:span 12">'+yn('Is the patient covered by additional insurance?')+'</div>')+
+  '<h4>Additional insurance</h4>'+g(fld("Subscriber's name",7)+fld('Relationship to patient ',5)+fld('Birthdate ',4,{type:'date'})+fld('SS# ',4)+fld('Insurance co. ',4)+fld('Group # ',4))+
+  '<h4>Assignment and release</h4><div class="pf-legal"><p>I certify that I, and/or my dependent(s), have insurance coverage with the company named below and assign directly to <strong>Dr. Teodora Buda-Gordon</strong> all insurance benefits, if any, otherwise payable to me for services rendered. I understand that I am financially responsible for all charges whether or not paid by insurance. I authorize the use of my signature on all insurance submissions.</p><p>The above-named dentist may use my health care information and may disclose such information to the above-named Insurance Company(ies) and their agents for the purpose of obtaining payment for services and determining insurance benefits or the benefits payable for related services. This consent will end when my current treatment plan is completed or one year from the date signed below.</p></div>'+
+  g(fld('Name of insurance company(ies)',12)+fld('Printed name of patient, parent, guardian or personal representative',8)+fld('Relationship to patient  ',4))+
+  sign('Signature of patient, parent, guardian or personal representative'))+
+ card('Phone numbers',g(
+  fld('Home',3,{type:'tel'})+fld('Work',3,{type:'tel'})+fld('Ext',2)+fld('Alt. phone',4,{type:'tel'})+
+  fld("Spouse's work phone",4,{type:'tel'})+fld('Best time and place to reach you',8))+
+  '<h4>In case of emergency, contact someone who does not live in your household</h4>'+g(fld('Name',6)+fld('Relationship',6)+fld('Phone',6,{type:'tel'})+fld('Alt. phone ',6,{type:'tel'}))));
+html+=part('hist','Dental and health history','Tap yes or no. If you are not sure, leave it blank and we will go over it together.',
+ card('Dental history',g(fld("Reason for today's visit",12,{area:1})+fld('Former dentist',6)+fld('City / State',6)+fld('Date of last dental visit',6)+fld('Date of last dental x-rays',6))+
+  '<h4>Have you had any of the following?</h4><div class="pf-yn">'+DENT.map(function(q){return yn(q)}).join('')+'</div>'+
+  '<div class="pf-g" style="margin-top:16px">'+fld('How often do you floss?',6)+fld('How often do you brush?',6)+'</div>')+
+ card('Health history',g(fld("Physician's name",8)+fld('Date of last visit',4))+
+  '<div class="pf-long"><b>Have you ever used a bisphosphonate medication? Common brand names are Fosamax, Actonel, Atelvia, Didronel and Boniva.</b>'+ch('Bisphosphonate',['Yes','No'])+'</div>'+
+  '<div class="pf-long"><b>Have you ever taken any of the group of drugs collectively referred to as “fen-phen”? These include combinations of Ionimin, Adipex, Fastin (brand names of phentermine), Pondimin (fenfluramine) and Redux (dexfenfluramine).</b>'+ch('Fen-phen',['Yes','No'])+'</div>'+
+  '<h4>Have you had any of the following?</h4><div class="pf-yn">'+MED.map(function(q){return q==='Hepatitis'?yn('Hepatitis','<input class="mini" name="Hepatitis type" placeholder="Type" aria-label="Hepatitis type">'):yn(q)}).join('')+'</div>'+
+  '<h4>Women</h4><div class="pf-yn">'+yn('Are you pregnant?')+yn('Are you nursing?')+yn('Taking birth control pills?')+'</div><div class="pf-g" style="margin-top:12px">'+fld('Due date',4)+'</div>'));
+html+=part('meds','Medications and allergies','Include vitamins and supplements.',
+ card('Medications',g(fld('Medications you are currently taking, and what each is for',12,{area:1})+fld('Pharmacy name',7)+fld('Pharmacy phone',5,{type:'tel'})))+
+ card('Allergies','<p class="sub" style="margin:-8px 0 14px;color:var(--soft)">Are you allergic to any of these? Tap all that apply.</p>'+ch('Allergy',['Aspirin','Barbiturates (sleeping pills)','Codeine','Iodine','Latex','Local anesthetic','Penicillin','Sulfa'],1)+'<div class="pf-g" style="margin-top:16px">'+fld('Other allergies',12)+'</div>'));
+html+=part('hipaa','New patient HIPAA consent','HIPAA: Notice of Privacy Practice acknowledgement.',
+ card('',
+  '<div class="pf-legal"><p>HIPAA is a federal law developed to give individuals the right to request restrictions on the use and/or disclosure of their Protected Health Information (PHI). Also, the individual is provided the right to request confidential communication of PHI that may be made by alternative means of correspondence.</p><p>The purpose of the Notice of Privacy Practice form is to acknowledge receipt and explain how Better Dental/Better Smiles may use or disclose your PHI. The notice also explains the rights that you are guaranteed under HIPAA regulations. All information provided on this form is part of your PHI and will never be shared with a 3rd party without your written consent or a court-ordered subpoena.</p></div>')+
+ card('Your details and contact preferences',g(fld('Patient name',8)+fld('Patient date of birth',4,{type:'date'})+fld('Best phone: home',6,{type:'tel'})+fld('Best phone: cell',6,{type:'tel'}))+
+  '<div style="margin-top:10px">'+
+  '<div class="pf-long"><b>On the number provided, may we leave detailed information regarding your appointments, billing matters and/or medical information?</b>'+ch('Leave detailed messages',['Yes','No'])+'</div>'+
+  '<div class="pf-long"><b>Would you like to be notified of appointments via text messaging?</b>'+ch('Text reminders',['Yes','No'])+'</div>'+
+  '<div class="pf-long"><b>There may come a time when we have to send you documents or paperwork. If so, would you like this sent to your email address?</b>'+ch('Documents by email',['Yes','No'])+'</div></div>'+
+  '<div class="pf-g" style="margin-top:14px">'+fld('If yes, email address',12,{type:'email'})+'</div>')+
+ card('People we may share your PHI with',g(fld('Name ',7)+fld('Relationship ',5)+fld('Name  ',7)+fld('Relationship   ',5)+fld('Name   ',7)+fld('Relationship    ',5)))+
+ card('','<div class="pf-legal"><p>By signing below, I hereby acknowledge receipt of Better Dental/Better Smiles’ Notice of Privacy Practice. I understand the purpose of this notice and agree to allow Better Dental/Better Smiles to relay detailed messages regarding my appointment(s), billing matters and/or PHI to myself or the persons listed above.</p></div>'+sign('Signature of responsible party')+'<p class="sub" style="margin-top:14px;font-size:14px;color:var(--soft)">You have the right to refuse to sign this document and, in so doing, your information will not be given out at any time, to anyone, without a signed release form.</p>'));
+html+=part('fin','Financial responsibility','Please read, then sign.',
+ card('','<div class="pf-legal"><p>Thank you for choosing <strong>Better Dental</strong> for your dental care. Our goal is to provide the finest dentistry possible. We know, at times, the costs of dentistry can run a little higher than expected.</p><p>If you have insurance, we will make every attempt to provide you with the most accurate fee estimate, according to the information provided by your insurance company. As a courtesy, we will bill your insurance company for covered services and ask only of you the estimated co-insurance fee(s) and/or deductible(s). Though we may be in-network with your insurance company, ultimately it is your responsibility to pay for services rendered. Any portion of the “allowed/approved amount” that is unpaid by your insurance will be your responsibility, unless otherwise written on a signed treatment plan. We, generally, allow 45 days for your insurance company to pay the claim(s). If they do not pay within the first 60 days, your account may become delinquent and you will be responsible for paying the account or getting the insurance company to do so.</p><p>If you do not have insurance, we will do our best to help you proceed with treatment. In an effort to ease your worry, we would like you to know we accept the following forms of payment for services rendered:</p></div>'+
+ '<div class="pf-pay"><div><i></i>Most major credit cards (Amex, Discover, MasterCard and Visa)</div><div><i></i>Personal checks</div><div><i></i>Cash</div><div><i></i>CareCredit (financing through Synchrony Bank)</div></div>'+
+ '<div class="pf-legal" style="margin-top:12px"><p>If your dental services require multiple visits, we will spread your costs over those visits. However, full payment must be made by the final service date. If we make an agreement to pay that extends farther than the final treatment date, you will be responsible for making the agreed upon payments by the agreed upon date(s). Otherwise, your account will immediately be considered delinquent and sent over to our collection agency. You will be responsible to pay reasonable collection fees, attorney fees and court costs incurred in the collection of your overdue account.</p></div>'+sign('Signature')+sign('Signature ')));
+F.innerHTML=html;
+var tabs=$('#pf-tabs'),parts=$$('#pf .pf-part');
+tabs.innerHTML=parts.map(function(p,i){return '<a href="#forms" data-go="'+p.id+'"'+(i?'':' class="on"')+'>'+p.dataset.t+'</a>'}).join('');
+tabs.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;e.preventDefault();var t=document.getElementById(a.dataset.go);scrollTo({top:t.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+var tq=0;function tTick(){tq=0;if(!F.offsetParent)return;var k=0;parts.forEach(function(p,i){if(p.getBoundingClientRect().top<220)k=i});$$('a',tabs).forEach(function(a,i){a.classList.toggle('on',i===k)})}
+addEventListener('scroll',function(){if(!tq){tq=1;requestAnimationFrame(tTick)}},{passive:true});
+// date inputs print oddly when empty in some browsers: switch to text on print
+function prep(){$$('#pf textarea').forEach(function(t){t.style.height='auto';t.style.height=t.scrollHeight+'px'})}
+addEventListener('beforeprint',prep);
+$$('[data-print]').forEach(function(b){b.addEventListener('click',function(){prep();window.print()})});
+})();
 
 /* ---------- first visit steps ---------- */
 var fvl=$$('#fvs .fvs-l li'),fvi=$$('#fvs .fvs-f img'),fvb=$$('#fvs .fvs-n i');
