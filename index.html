@@ -50,7 +50,7 @@ p{margin:0;text-wrap:pretty}a{color:inherit}img{display:block;max-width:100%}.ti
 #curtain.lift i:first-child{transition-delay:.09s}
 #bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:60}
 header{position:fixed;top:0;left:0;right:0;z-index:50;transition:transform .5s var(--ease),background .3s,box-shadow .3s}
-header.hide{transform:translateY(-100%)}
+header.hide{transform:translateY(-100%)}header.navy{background:rgba(11,47,91,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
 header.solid{background:rgba(244,247,250,.86);backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
 .logo,.links a,.tel,.nav .btn{white-space:nowrap}.logo{display:flex;align-items:center;gap:10px;font:700 20px 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;text-decoration:none}
@@ -759,7 +759,7 @@ var q=$('#q'),qt=q.textContent.trim();q.setAttribute('aria-label',qt);q.innerHTM
 var hdr=$('#hdr'),bar=$('#bar'),rev=$('#reviews'),pars=$$('.par'),last=0,tick=false;
 function frame(){tick=false;var y=scrollY,vh=innerHeight,max=document.documentElement.scrollHeight-vh;
 bar.style.transform='scaleX('+(max>0?y/max:0)+')';
-var hero=$('#hero'),over=!!hero.offsetParent&&y<hero.offsetHeight-80;hdr.classList.toggle('over',over);hdr.classList.toggle('solid',y>30&&!over);scene();hdr.classList.toggle('hide',y>last&&y>500&&!root.classList.contains('menu-open'));last=y;
+var hero=$('#hero'),over=!!hero.offsetParent&&y<hero.offsetHeight-80;hdr.classList.toggle('over',over);hdr.classList.toggle('solid',y>30&&!over);hdr.classList.toggle('navy',y>30&&over);scene();hdr.classList.toggle('hide',y>last&&y>500&&!root.classList.contains('menu-open'));last=y;
 if(!reduce)pars.forEach(function(p){if(!p.offsetParent)return;var r=p.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var k=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh));p.firstElementChild.style.translate='0 '+(-6+k*-5.5).toFixed(2)+'%'});
 if(rev.offsetParent){var rr=rev.getBoundingClientRect();rev.style.setProperty('--p',Math.max(0,Math.min(1,(vh-rr.top)/(vh*.7))).toFixed(3));
 var qr=q.getBoundingClientRect(),n=Math.round(Math.max(0,Math.min(1,(vh*.85-qr.top)/(vh*.55)))*qs.length);qs.forEach(function(s,i){s.classList.toggle('on',i<n)})}}
